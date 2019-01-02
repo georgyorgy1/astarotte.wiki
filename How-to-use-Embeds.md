@@ -1,4 +1,4 @@
-To add an embedded command, please make sure to add this as your reaction:
+To add an embedded reaction, please make sure to add this as your reaction:
 ```
 {
     "color": color code,
