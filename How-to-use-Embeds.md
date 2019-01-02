@@ -6,6 +6,6 @@ To add an embedded command, please make sure to add this as your reaction:
 }
 ```
 <br>
-Use this to build your embeds: https://embedbuilder.nadekobot.me/ (I will write a proper embed builder soon).
+Use this to build your embeds: https://embedbuilder.nadekobot.me/.
 
 NOTE: Make sure to add both the color and image. Otherwise, the bot will not record your response.
